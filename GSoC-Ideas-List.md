@@ -1,5 +1,3 @@
-# GSoC 2016 Idea List
-
 This is Venture Media's idea list of Google Summer of Code 2016.
 
 ## Add support for image networks
